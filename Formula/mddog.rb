@@ -1,27 +1,27 @@
 class Mddog < Formula
-  desc "Render Markdown in the terminal the way a browser shows it"
-  homepage "https://mddog.pages.dev"
+  desc "GitHub-style terminal Markdown viewer with big headings, diagrams, and math"
+  homepage "https://mddog.dev"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/qu8n/mddog/releases/download/v1.12.0/mdd-macos-arm64.tar.gz"
-      sha256 "4a09c408b0e732a501d5e9485365941b954d4b53ad1204f599b1be0f6875b9e2"
+      url "https://github.com/qu8n/mddog/releases/download/v1.13.0/mdd-macos-arm64.tar.gz"
+      sha256 "5ec0c1ab3f3152b09603017fc825a3846760948fd8d6846787ad3ccd47c984d1"
     end
     on_intel do
-      url "https://github.com/qu8n/mddog/releases/download/v1.12.0/mdd-macos-x86_64.tar.gz"
-      sha256 "39d5a2093f43b7353b0bf7bd8ebad2138fb49ed3c3e65e7da671a42bf6bdc8a3"
+      url "https://github.com/qu8n/mddog/releases/download/v1.13.0/mdd-macos-x86_64.tar.gz"
+      sha256 "41d16e5202613988755a3d2534884555bd9bc1bda12a455b3199298c8c1be78d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/qu8n/mddog/releases/download/v1.12.0/mdd-linux-arm64.tar.gz"
-      sha256 "c57c87f90d939f50b85d63d5ae2e424cfbdf66678b3ef1a4a497f33aeeb03d7b"
+      url "https://github.com/qu8n/mddog/releases/download/v1.13.0/mdd-linux-arm64.tar.gz"
+      sha256 "f712614533fd0467ccc892465d721f39a06c66b3e8685f2ba3d211d7f42cf8d1"
     end
     on_intel do
-      url "https://github.com/qu8n/mddog/releases/download/v1.12.0/mdd-linux-x86_64.tar.gz"
-      sha256 "ae780abd6412777b592bcd628e40fa3a7241224029e144f3cfc0040763c21ce7"
+      url "https://github.com/qu8n/mddog/releases/download/v1.13.0/mdd-linux-x86_64.tar.gz"
+      sha256 "7a3ed5bb011eb59c55a391f50472b36167d4765ed3da4f1bf8ac6d2b888b6a40"
     end
   end
 
