@@ -5,23 +5,23 @@ class Mddog < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/qu8n/mddog/releases/download/v1.13.0/mdd-macos-arm64.tar.gz"
-      sha256 "5ec0c1ab3f3152b09603017fc825a3846760948fd8d6846787ad3ccd47c984d1"
+      url "https://github.com/qu8n/mddog/releases/download/v1.13.1/mdd-macos-arm64.tar.gz"
+      sha256 "b6df59738157a3f167c2adfc0079451c3e7563a4c2b8289664937dbfcad0e1f4"
     end
     on_intel do
-      url "https://github.com/qu8n/mddog/releases/download/v1.13.0/mdd-macos-x86_64.tar.gz"
-      sha256 "41d16e5202613988755a3d2534884555bd9bc1bda12a455b3199298c8c1be78d"
+      url "https://github.com/qu8n/mddog/releases/download/v1.13.1/mdd-macos-x86_64.tar.gz"
+      sha256 "4deda66a489ab7990a12b599d6145ff436797822d7f4b086edf7705a0357abbc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/qu8n/mddog/releases/download/v1.13.0/mdd-linux-arm64.tar.gz"
-      sha256 "f712614533fd0467ccc892465d721f39a06c66b3e8685f2ba3d211d7f42cf8d1"
+      url "https://github.com/qu8n/mddog/releases/download/v1.13.1/mdd-linux-arm64.tar.gz"
+      sha256 "64d060e80af5903a6547b44deee4a91cd7562fed8a6a3becfad6cd679a60518d"
     end
     on_intel do
-      url "https://github.com/qu8n/mddog/releases/download/v1.13.0/mdd-linux-x86_64.tar.gz"
-      sha256 "7a3ed5bb011eb59c55a391f50472b36167d4765ed3da4f1bf8ac6d2b888b6a40"
+      url "https://github.com/qu8n/mddog/releases/download/v1.13.1/mdd-linux-x86_64.tar.gz"
+      sha256 "db29e6aa9fed7fc12a22cbacc2e8134ba0578244421478c1c6795995fa1b2a2c"
     end
   end
 
