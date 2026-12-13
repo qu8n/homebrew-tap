@@ -1,9 +1,9 @@
 # qu8n/homebrew-tap
 
-Homebrew formulae for [mddog](https://github.com/qu8n/mddog).
+mddog moved to Homebrew core. Install it with:
 
 ```sh
-brew install qu8n/tap/mddog
+brew install mddog
 ```
 
-The release workflow in the mddog repo updates `Formula/mddog.rb` on every tagged release. Don't edit it here by hand.
+If you installed it from this tap, `brew update` moves it to the core formula. You can then untap this repo with `brew untap qu8n/tap`.
